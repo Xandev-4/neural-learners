@@ -1,0 +1,102 @@
+# Frontend ignores
+# Dependencies - These get downloaded automatically
+node_modules/
+
+# Next.js Build Output - Gets created when you build your app
+.next/
+out/
+
+# Environment Variables - Your secret keys and passwords
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs - Error and debug information files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System Files - Mac/Windows junk files
+.DS_Store
+Thumbs.db
+
+# Editor Files - Settings from your code editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing Coverage - Reports from tests
+coverage/
+.nyc_output/
+
+# Production Build - Files created during deployment
+dist/
+build/
+
+# Temporary Files
+*.tmp
+.cache/
+
+# Vercel Deployment Files (if you use Vercel)
+.vercel
+
+# Backend stuff to ignore:
+# Dependencies - Downloaded packages
+node_modules/
+
+# Environment Variables - Your secrets and API keys
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# User Uploaded Files - Files users upload to your server
+uploads/
+
+# Logs - Error and debug files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build Output - Compiled files
+dist/
+build/
+*.tsbuildinfo
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary Files
+*.tmp
+.cache/
+temp/
+tmp/
